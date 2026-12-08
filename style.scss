@@ -160,6 +160,9 @@ body {
             // background-color: red;
             margin-left: 31%;
             width: 74%;
+            height: fit-content;
+            overflow-y: hidden;
+            position: relative;
 
             &:nth-child(2){
                 margin-top: 16vh;
@@ -169,9 +172,16 @@ body {
                 font-size: 6vw;
                 text-transform: uppercase;
                 line-height: 14vh;
+                overflow-y:hidden;
             }
             h2{
                 display: inline-block;
+
+                &:hover{
+                    -webkit-text-stroke: 0.9px #fff;
+                    color: transparent;
+                    font-weight: 500;
+                }
             }
         }
     }

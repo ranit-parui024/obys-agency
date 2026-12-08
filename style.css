@@ -145,6 +145,10 @@ body {
 #main #page1 .intro-line {
   margin-left: 31%;
   width: 74%;
+  height: -moz-fit-content;
+  height: fit-content;
+  overflow-y: hidden;
+  position: relative;
 }
 #main #page1 .intro-line:nth-child(2) {
   margin-top: 16vh;
@@ -153,7 +157,13 @@ body {
   font-size: 6vw;
   text-transform: uppercase;
   line-height: 14vh;
+  overflow-y: hidden;
 }
 #main #page1 .intro-line h2 {
   display: inline-block;
+}
+#main #page1 .intro-line h2:hover {
+  -webkit-text-stroke: 0.9px #fff;
+  color: transparent;
+  font-weight: 500;
 }/*# sourceMappingURL=style.css.map */
