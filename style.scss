@@ -61,6 +61,19 @@ body {
         opacity:1;
     }
 }
+
+.mousefollower{
+    border: 2px solid #fff;
+    background-color: rgb(255, 255, 255);
+    transform: scale(2) !important;
+    mix-blend-mode: difference;
+    z-index: 999;
+    &:hover{
+        transform: scale(2) !important;
+    }
+}
+
+
 #loader{
     height: 100%;
     width: 100%;
@@ -115,11 +128,51 @@ body {
 }
 #main {
     position: relative;
+    overflow-x: hidden;
     // background-color: #111;
 
     #page1 {
         height: 100vh;
         width: 100%;
         background-color: #151515;
+
+        #nav{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            padding: 2.5vw 4.5vw;
+
+            #nav-part2{
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 4vw;
+
+                h4{
+                    font-weight: 500;
+                    font-size: 1.5vw;
+                }
+            }
+        }
+
+        .intro-line{
+            // background-color: red;
+            margin-left: 31%;
+            width: 74%;
+
+            &:nth-child(2){
+                margin-top: 16vh;
+            }
+
+            h1,h2{
+                font-size: 6vw;
+                text-transform: uppercase;
+                line-height: 14vh;
+            }
+            h2{
+                display: inline-block;
+            }
+        }
     }
 }

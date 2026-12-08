@@ -43,4 +43,13 @@ function loaderAnime() {
     })
 
 }
+function cursorAnimation() {
+  Shery.mouseFollower({
+    skew: true,
+    ease: "cubic-bezier(0.23, 1, 0.320, 1)",
+    duration: 0.4,
+  });
+  Shery.makeMagnet("#nav-part2 h4");
+}
+cursorAnimation();
 loaderAnime();
