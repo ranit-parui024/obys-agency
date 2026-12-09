@@ -92,7 +92,8 @@ body {
   justify-content: flex-start;
   gap: 1.5vw;
 }
-#loader .line #line-counter h5, #loader .line #line-counter h6 {
+#loader .line #line-counter h5,
+#loader .line #line-counter h6 {
   font-size: 3.5vw;
   font-family: "silkserif-lightitalic-webfont";
   font-weight: 100;
@@ -153,7 +154,8 @@ body {
 #main #page1 .intro-line:nth-child(2) {
   margin-top: 16vh;
 }
-#main #page1 .intro-line h1, #main #page1 .intro-line h2 {
+#main #page1 .intro-line h1,
+#main #page1 .intro-line h2 {
   font-size: 6vw;
   text-transform: uppercase;
   line-height: 14vh;
@@ -161,9 +163,69 @@ body {
 }
 #main #page1 .intro-line h2 {
   display: inline-block;
+  border-bottom: 0.5vw solid #fff;
+  padding-bottom: 0.8vw;
+  transition: color 0.3s ease, border-color 0.4s ease, -webkit-text-stroke 0.4s ease;
 }
 #main #page1 .intro-line h2:hover {
   -webkit-text-stroke: 0.9px #fff;
   color: transparent;
   font-weight: 500;
+  border-bottom: 0.5vw solid transparent;
+}
+#main #page2 {
+  padding-top: 20vh;
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  background-color: #151515;
+}
+#main #page2 #video-container {
+  height: 60vh;
+  width: 70vw;
+  position: relative;
+  left: 30%;
+}
+#main #page2 #video-container #vdo-crsr {
+  height: 8vw;
+  width: 8vw;
+  border-radius: 50%;
+  background-color: #FFA63D;
+  color: white;
+  position: absolute;
+  z-index: 9;
+  top: -10%;
+  left: 80%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#main #page2 #video-container #vdo-crsr i {
+  font-size: 2vw;
+  text-align: center;
+}
+#main #page2 #video-container img {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+#main #page2 #video-container video {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+#main #page3 {
+  min-height: 100vh;
+  width: 100%;
+  background-color: rgb(108, 80, 11);
+  position: relative;
+}
+#main #page4 {
+  height: 100vh;
+  width: 100%;
+  background-color: rgb(6, 58, 6);
+  position: relative;
 }/*# sourceMappingURL=style.css.map */
